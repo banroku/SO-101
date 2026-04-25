@@ -1,0 +1,35 @@
+{
+  "os": "Windows-11-10.0.26200-SP0",
+  "python": "CPython 3.12.13",
+  "startedAt": "2026-04-19T07:54:20.054164Z",
+  "args": [
+    "--dataset.repo_id=banroku/SO-101",
+    "--policy.type=act",
+    "--output_dir=outputs/train/act_SO-101",
+    "--job_name=act_SO-101",
+    "--policy.device=cpu",
+    "--wandb.enable=true",
+    "--policy.repo_id=banroku/my_policy",
+    "--steps=10000"
+  ],
+  "program": "-m __main__",
+  "git": {
+    "remote": "https://github.com/banroku/SO-101.git",
+    "commit": "f17aba13e7dc8cf31fb8b02a4cc5c8097199c540"
+  },
+  "root": "outputs\\train\\act_SO-101",
+  "host": "fuji2026",
+  "executable": "C:\\Users\\sakai\\Documents\\git\\SO-101\\.venv\\Scripts\\python.exe",
+  "cpu_count": 8,
+  "cpu_count_logical": 16,
+  "disk": {
+    "/": {
+      "total": "491443449856",
+      "used": "187339698176"
+    }
+  },
+  "memory": {
+    "total": "16302075904"
+  },
+  "writerId": "9871peri2ueqzs7hal90c27wemnkdcgl"
+}
